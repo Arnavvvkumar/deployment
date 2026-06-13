@@ -1,0 +1,6 @@
+﻿"Model","Target Prune","Actual Prune","Model Size (in MB)","MLP channels removed","SQUAD F1","BoolQ","NQ F1","NQ EM","Speed"
+"Qwen3.5 0.8B DepGraph MLP + LoRA","1%","1.00%","1441.42","36","51.27","72","5.16","1","0.1557"
+"Qwen3.5 0.8B DepGraph MLP + LoRA","3%","3.01%","1431.29","108","59.34","34","7.28","4","0.1626"
+"Qwen3.5 0.8B DepGraph MLP + LoRA","5%","5.02%","1421.17","180","54.46","60","3.24","1","0.1909"
+"Qwen3.5 0.8B DepGraph MLP + LoRA","7%","7.03%","1411.04","252","42.97","71","6.26","3","0.2163"
+"Qwen3.5 0.8B DepGraph MLP + LoRA","10%","10.04%","1395.86","360","33.7","62","4.24","0","0.259"

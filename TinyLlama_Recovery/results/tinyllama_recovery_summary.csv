@@ -1,0 +1,5 @@
+﻿"Model","Target Prune","Actual Prune","Model Size (in MB)","MLP channels removed","SQUAD F1","BoolQ","NQ F1","NQ EM","Speed"
+"TinyLlama 1.1B DepGraph MLP + LoRA","1%","1.07%","2083.59","60","36.59","11","4.57","0","0.0717"
+"TinyLlama 1.1B DepGraph MLP + LoRA","3%","3.05%","2054.71","172","32.79","18","5.13","1","0.0695"
+"TinyLlama 1.1B DepGraph MLP + LoRA","5%","5.04%","2025.84","284","27.74","42","4.51","0","0.0789"
+"TinyLlama 1.1B DepGraph MLP + LoRA","7%","7.03%","1996.96","396","27.84","13","4.38","0","0.0756"

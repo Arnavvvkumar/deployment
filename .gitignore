@@ -1,0 +1,146 @@
+# ----------------------------------------------------------------------------
+# Model weights & binaries  (NEVER commit — multi-GB, exceed GitHub limits)
+# ----------------------------------------------------------------------------
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.h5
+*.tflite
+*.npz
+
+# Split model chunks
+**/qwen25_chunks/
+**/*chunks*/part_*
+
+# HuggingFace checkpoint directories (weights live here)
+Pruned models/hf_models/
+**/hf_pruned/
+**/hf_recovered/
+**/lora_adapters/
+
+# ----------------------------------------------------------------------------
+# Third-party source clones (have their own upstream repos & history)
+# ----------------------------------------------------------------------------
+llama_cpp_source/
+wanda/
+DepGraph_Qwen/Torch-Pruning/
+DepGraph_Qwen/Torch-Pruning-clean/
+Qwen35_Prune_Comparison/FLAP/
+Qwen35_Prune_Comparison/LLM-Pruner/
+Qwen35_Prune_Comparison/SliceGPT_TransformerCompression/
+
+# ----------------------------------------------------------------------------
+# Node / JS tooling deps (regenerable; deep pnpm paths break Windows git)
+# ----------------------------------------------------------------------------
+**/node_modules/
+**/.pnpm/
+**/.pnpm-store/
+*.tsbuildinfo
+
+# ----------------------------------------------------------------------------
+# Python
+# ----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# ----------------------------------------------------------------------------
+# Compiled binaries / libraries (regenerable build output, platform-specific)
+# ----------------------------------------------------------------------------
+*.exe
+*.dll
+*.so
+*.so.*
+*.dylib
+*.lib
+*.a
+*.o
+*.obj
+QA models/llama/
+QA models/llama_cpu/
+
+# ----------------------------------------------------------------------------
+# Stashed-aside nested git repo (temporary, restored after export)
+# ----------------------------------------------------------------------------
+**/.git__survey_backup/
+
+# ----------------------------------------------------------------------------
+# Deployment-specific files with host/IP/local paths — kept OUT of the repo
+# (use the sanitized pi_quantized_results.csv instead)
+# ----------------------------------------------------------------------------
+QA models/run_pi_quantized_models_final.py
+QA models/run_pi_dashed_fill.py
+QA models/eval_squad_pi.py
+QA models/eval_boolq_pi.py
+QA models/eval_nq_pi.py
+QA models/eval_squad_pi_gemma.py
+QA models/eval_boolq_pi_gemma.py
+QA models/eval_nq_pi_gemma.py
+QA models/eval_squad_pi_gemma_fixedprompt.py
+QA models/eval_boolq_pi_gemma_fixedprompt.py
+QA models/eval_nq_pi_gemma_fixedprompt.py
+QA models/pi_results/pi_quantized_models_final.csv
+QA models/pi_results/pi_quantized_models_final.xlsx
+
+# ----------------------------------------------------------------------------
+# Evaluation harness internals — kept OUT of the minimal review copy
+# (dataset loops + scoring/parsing methodology; only the generic llama-server
+# client llama_runner.py is shared)
+# ----------------------------------------------------------------------------
+QA models/eval_squad.py
+QA models/eval_boolq.py
+QA models/eval_nq.py
+QA models/eval_utils.py
+
+# ----------------------------------------------------------------------------
+# Verbose llama.cpp server boot logs (noise; metrics live in *_terminal_log.txt
+# and per-sample *_debug.jsonl which ARE kept)
+# ----------------------------------------------------------------------------
+**/llama-server-stderr.txt
+**/llama-server-stdout.txt
+**/llama-server-cpu-stderr.txt
+**/llama-server-cpu-stdout.txt
+**/llama_server.log
+
+# Large tokenizer artifacts (regenerable; ~11MB each, weights already excluded)
+**/tokenizer.json
+
+# ----------------------------------------------------------------------------
+# Process / run artifacts (transient)
+# ----------------------------------------------------------------------------
+*.pid
+nohup.out
+
+# ----------------------------------------------------------------------------
+# Agent config & internal scratch (not part of the paper artifact)
+# ----------------------------------------------------------------------------
+.claude/
+_master_dump/
+_workbook_cleanup/
+
+# ----------------------------------------------------------------------------
+# OS / editor
+# ----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# ----------------------------------------------------------------------------
+# Archives
+# ----------------------------------------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
